@@ -9,7 +9,7 @@
 * **GET** `/signup` 
 * **GET** `/login`
 
-##  `/api/photos` Photo Gallery Page  
+##  `/photos` Photo Gallery Page  
 
 * Navigation Bar 
 * Add photo button
@@ -19,12 +19,12 @@
 * Comment 
     * **POST** `/api/comment`
 
-## **POST** `/api/photo/new` Photo creation Page 
+## `/photo/new` Photo creation Page 
 
 * Navigation 
 * Form (modal) 
 
-## `/api/photo/:photoId` Photo Detail Page 
+## `/photo/:photoId` Photo Detail Page 
 
 * Navigation Page 
 * Photo - edit/delete photo by owner
@@ -36,7 +36,7 @@
     * **PUT** `/api/comments/:commentId` Edit comment 
 
 
-## `/api/album` Albums Page 
+## `/albums` Albums Page 
 
 * Navigation Bar 
 * Albums 
@@ -46,7 +46,7 @@
     * **DELETE** `/api/album/:albumId` Delete an album
     * **GET** `/api/photos/:albumId` Get a specific album 
 
-## `/api/album/:albumId` Specific Album Page 
+## `/album/:albumId` Specific Album Page 
 
 * Navigation Bar 
 * Image display buttons (bonus)
