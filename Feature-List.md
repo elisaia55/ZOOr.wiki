@@ -18,5 +18,6 @@ Users can sign-up, log-in, and log-out.
 
 ## Bonus 
 * Users can follow other users 
-
+* AWS upload
+* Google Maps
 
