@@ -4,7 +4,7 @@
 ## Sign-up
 * **GET** /signup 
 
-# Photos 
+## Photos 
 * **GET** `/api/photos` Gets all photos
 * **POST** `/api/photos` Create a new photo
 * **PUT** `/api/photos/:photoId` Update a photo 
