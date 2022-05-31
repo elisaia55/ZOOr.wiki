@@ -9,12 +9,12 @@ Users can sign-up, log-in, and log-out.
 * Users can update their photos
 * Users can delete photos that they have added
 
-## Albums
+## Comments
 
-* Users can add albums
-* Users can view albums
-* Users can update their albums 
-* Users can delete albums
+* Users can add comments to photos
+* Users can view comments of photos
+* Users can update their comments 
+* Users can delete comments
 
 ## Bonus 
 * Users can follow other users 
