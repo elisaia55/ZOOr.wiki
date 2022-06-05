@@ -36,23 +36,5 @@
     * **PUT** `/api/comments/:commentId` Edit comment 
 
 
-## `/albums` Albums Page 
-
-* Navigation Bar 
-* Albums 
-    * **GET** `/api/albums` Gets all albums
-    * **POST** `/api/albums` Create a new album
-    * **PUT** `/api/album/:albumId` Update an album 
-    * **DELETE** `/api/album/:albumId` Delete an album
-    * **GET** `/api/photos/:albumId` Get a specific album 
-
-## `/album/:albumId` Specific Album Page 
-
-* Navigation Bar 
-* Image display buttons (bonus)
-* Photo from album 
-   * **GET** `/api/photos/:photoId` Get a specific photo 
-   * **DELETE** `/api/album/:albumId/:photoId` Delete a photo from specific album 
-   * **PUT** `/api/album/:albumId` Update an album
  
 
