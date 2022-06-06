@@ -1,5 +1,3 @@
+https://drawsql.app/three-musketeers-co-/diagrams/zoor
 
-https://drawsql.app/three-musketeers-co-/diagrams/zooer
-
-![DATABASE SCHEMA ZOOOER FINAL](https://user-images.githubusercontent.com/99278056/170752938-0d5c3f14-6828-4e8c-a705-a4ee3bfd4f57.png)
-
+![image](https://user-images.githubusercontent.com/99278056/172116277-68b6f4c3-4e40-49fe-a7cc-9f142f05f8e0.png)
