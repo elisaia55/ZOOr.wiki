@@ -5,11 +5,6 @@
 * **DELETE** `/api/photos/:id` delete a photo
 * **PUT** `/api/photos/:id` edit a photo 
 
-## Albums 
-* **GET** `/api/albums` get all albums
-* **POST** `/api/albums` create a new album
-* **DELETE** `/api/albums/:id` delete an album 
-* **PUT** `/api/albums/:id` edit an album
 
 ## Comments 
 * **GET** `/api/comments/` get all comments
@@ -17,3 +12,7 @@
 * **PUT** `api/comments/:id` edit a comment  
 * **DELETE** `/api/comments/:id` delete an comment
 
+## Likes
+* **GET** `/api/likes/:photoId` get all likes
+* **POST** `/api/likes/:photoId` create a like 
+* **DELETE** `/api/likes/` delete a like
